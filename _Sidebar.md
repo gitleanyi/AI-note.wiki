@@ -1,2 +1,2 @@
 - sidebar
-- list?[text](url)
+- [AI?] (https://gitleanyi.github.io/AI-note/)
