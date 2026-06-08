@@ -1,0 +1,2 @@
+- sidebar
+- [AI-note.md] (AI-note.md)
