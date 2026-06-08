@@ -1,2 +1,2 @@
 - sidebar
-- [AI?] (https://gitleanyi.github.io/AI-note/)
+- [AI?](https://gitleanyi.github.io/AI-note/)
