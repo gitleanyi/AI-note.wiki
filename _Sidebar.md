@@ -1,2 +1,2 @@
 - sidebar
-- [AI-note.md] (AI-note.md)
+- list?[text](url)
